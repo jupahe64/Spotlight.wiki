@@ -5,6 +5,7 @@
 2. [Editor Controls and Menus](#editor-controls-and-menus)
     - [3D View](#3d-view)
         - [Moving Your View](#moving-your-view)
+        - [Selecting and Moving Objects](#selecting-and-moving-objects)
         - Object Mode
         - Linking Mode
     - Object List
@@ -32,6 +33,10 @@ This is what the editor looks like with Super Bell Hill (`EnterCatMarioStage`) l
 The 3D View is the main part of Spotlight, as it's where you position objects in the level. It has two modes: **Object Mode** and **Linking Mode**. We'll get to those in a bit, first lets go over the controls.
 ### Moving Your View
 You can move your view using the mouse. Right click & drag to rotate the camera, Left click & drag to pan the camera<br/>
-![Spotlight-MouseMovement](https://user-images.githubusercontent.com/44330283/76053890-91a19000-5f23-11ea-979c-a34a8e580284.gif)<br/>
-Zoom in and out by using the Scrollwheel. While zooming, Spotlight will zoom towards where the mouse is, so keep that in-mind.<br/>![Spotlight-MouseMovement2](https://user-images.githubusercontent.com/44330283/76054045-2c01d380-5f24-11ea-8263-3505ad8aede6.gif)<br/>Select an object by hovering your mouse over the object and then Left Clicking. This will highlight the object and fill out the Properties Area (The **lower left** section of the window). Click the object again to deselect it.
-<br/>![Spotlight-SelectObject](https://user-images.githubusercontent.com/44330283/76054187-b21e1a00-5f24-11ea-93cb-21b088f2eaae.gif)<br/>
+![Spotlight-MouseMovement](https://user-images.githubusercontent.com/44330283/76103473-9cd9d780-5f86-11ea-97f1-63abc4926f3b.gif)<br/>
+Zoom in and out by using the Scrollwheel. While zooming, Spotlight will zoom towards where the mouse is, so keep that in-mind.<br/>![Spotlight-MouseMovement2](https://user-images.githubusercontent.com/44330283/76103793-27bad200-5f87-11ea-981e-602692c049e9.gif)<br/>
+### Selecting and Moving Objects
+Select an object by hovering your mouse over the object and then Left Clicking. This will highlight the object and fill out the Properties Area (The **lower left** section of the window). Click the object again to deselect it.
+<br/>![Spotlight-SelectObject](https://user-images.githubusercontent.com/44330283/76104090-9a2bb200-5f87-11ea-8eb4-9a3a5750d5b1.gif)<br/>
+Select multiple objects by holding shift and Left Clicking. You can also deselect one if multiple are selected by holding shift. Left Clicking any of the selected objects will deselect all of the selected objects at once.<br/>![Spotlight-SelectMultiple](https://user-images.githubusercontent.com/44330283/76104488-4e2d3d00-5f88-11ea-8fd3-2be225b84595.gif)<br/>
+Move selected objects by Left Click and dragging them. You can press [X], [Y], or [Z] to use the Axis Locks (Allowing you to move on a specific axis only). Alternatively, you can hold shift and press [X], [Y], or [Z] to do a Dual Axis Lock (It excludes the button you pressed). All selected objects will move when you Left Click and drag.
