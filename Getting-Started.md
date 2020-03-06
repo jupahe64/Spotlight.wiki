@@ -7,13 +7,13 @@ Table of Contents:
 ---
 # Getting Started with Spotlight
 Spotlight is a Super Mario 3D World editor. Naturally this means you're going to need to get yourself the game's files.<br/><br/>
-We prefer that you get them using a real Wii U that's homebrewed so you can run a disk ripper like [Disc2App](https://wiiu.hacks.guide/disc2app.html)<br/>
-Ideally, you will have a backup copy of the original files before you start editing. Spotlight requires a folder containing the following folders (which have files in them). The folder containing these might be called "Content".
+We prefer that you get them using a real Wii U that's homebrewed so you can run a disk ripper like [Disc2App](https://wiiu.hacks.guide/disc2app.html).<br/>
+Ideally, you will have a backup copy of the original files before you start editing. Spotlight requires a folder containing the following folders (which have files in them). The folder containing these might be called "Content".<br/>
 ![image](https://user-images.githubusercontent.com/44330283/75613652-184e0b80-5ae5-11ea-8d13-503deee43642.png)<br/>
 Once these are acquired, you can start using Spotlight.
 
 # Installing Spotlight
-Download the latest release of Spotlight from the [Releases Page](https://github.com/jupahe64/Spotlight/releases) (Not the source code). Unblock the .zip by right clicking it and going to the properties. Check **Unblock**, then click **Apply**, and finally click OK. Once that's done you should be good to continue.
+Download the latest release of Spotlight from the [Releases Page](https://github.com/jupahe64/Spotlight/releases) (Not the source code). Unblock the .zip by right clicking it and going to the properties. Check **Unblock**, then click **Apply**, and finally click OK. Once that's done you should be good to continue.<br/>
 ![image](https://user-images.githubusercontent.com/44330283/75633682-e3f94e80-5bbb-11ea-9f53-eb554bdb1f7e.png)
 <br/>Inside the .zip file are the programs files. Extract them to a folder and you should be able to launch the program by double clicking "SpotLight.exe".<br/>
 ![image](https://user-images.githubusercontent.com/44330283/75633689-fc696900-5bbb-11ea-9b1f-06fd64b4ad78.png)
