@@ -1,4 +1,4 @@
-Table of Contents:
+# Table of Contents:
 1. [Getting Started With Spotlight](#getting-started-with-spotlight)
 2. [Installing Spotlight](#installing-spotlight)
 3. [Your First Visit](#your-first-visit)
