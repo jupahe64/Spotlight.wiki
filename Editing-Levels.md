@@ -5,7 +5,9 @@
 2. [Editor Controls and Menus](#editor-controls-and-menus)
     - [3D View](#3d-view)
         - [Moving Your View](#moving-your-view)
+        - [ViewCube™️](#viewcube)
         - [Selecting and Moving Objects](#selecting-and-moving-objects)
+        - [Rotating and Scaling Objects](#rotating-and-scaling-objects)
         - Object Mode
         - Linking Mode
     - Object List
@@ -34,9 +36,15 @@ The 3D View is the main part of Spotlight, as it's where you position objects in
 ### Moving Your View
 You can move your view using the mouse. Right click & drag to rotate the camera, Left click & drag to pan the camera<br/>
 ![Spotlight-MouseMovement](https://user-images.githubusercontent.com/44330283/76103473-9cd9d780-5f86-11ea-97f1-63abc4926f3b.gif)<br/>
-Zoom in and out by using the Scrollwheel. While zooming, Spotlight will zoom towards where the mouse is, so keep that in-mind.<br/>![Spotlight-MouseMovement2](https://user-images.githubusercontent.com/44330283/76103793-27bad200-5f87-11ea-981e-602692c049e9.gif)<br/>
+Zoom in and out by using the Scroll-wheel. While zooming, Spotlight will zoom towards where the mouse is, so keep that in-mind.<br/>![Spotlight-MouseMovement2](https://user-images.githubusercontent.com/44330283/76103793-27bad200-5f87-11ea-981e-602692c049e9.gif)<br/>
+### ViewCube
+This is the ViewCube.<br/>![image](https://user-images.githubusercontent.com/44330283/76134010-2feb2f80-5fd0-11ea-8e23-da2e3e07bd97.png)<br/>It lets you quickly re-orientate the view-port by clicking on a cube face. (Excuse the glitchyness of the gif)<br/>![Spotlight-ViewCube](https://user-images.githubusercontent.com/44330283/76134352-688c0880-5fd2-11ea-8e69-48b2c0322063.gif)<br/>
 ### Selecting and Moving Objects
 Select an object by hovering your mouse over the object and then Left Clicking. This will highlight the object and fill out the Properties Area (The **lower left** section of the window). Click the object again to deselect it.
 <br/>![Spotlight-SelectObject](https://user-images.githubusercontent.com/44330283/76104090-9a2bb200-5f87-11ea-8eb4-9a3a5750d5b1.gif)<br/>
 Select multiple objects by holding shift and Left Clicking. You can also deselect one if multiple are selected by holding shift. Left Clicking any of the selected objects will deselect all of the selected objects at once.<br/>![Spotlight-SelectMultiple](https://user-images.githubusercontent.com/44330283/76104488-4e2d3d00-5f88-11ea-8fd3-2be225b84595.gif)<br/>
-Move selected objects by Left Click and dragging them. You can press [X], [Y], or [Z] to use the Axis Locks (Allowing you to move on a specific axis only). Alternatively, you can hold shift and press [X], [Y], or [Z] to do a Dual Axis Lock (It excludes the button you pressed). All selected objects will move when you Left Click and drag.
+Move selected objects by Left Click and dragging them. You can press [X], [Y], or [Z] to use the Axis Locks (Allowing you to move on a specific axis only). Alternatively, you can hold shift and press [X], [Y], or [Z] to do a Dual Axis Lock (It excludes the button you pressed). You don't have to hold shift after the Axis Lock / Dual Axis Lock appears (Two lines in the axis you can move in). All selected objects will move when you Left Click and drag.<br/>![Spotlight-MoveObject](https://user-images.githubusercontent.com/44330283/76132361-76885c00-5fc7-11ea-869b-0a9980fa673f.gif)<br/>
+While dragging an object, you can hold Shift to snap objects along a grid. This also works with the above Axis Lock and Dual Axis Lock.<br/><img src="https://user-images.githubusercontent.com/44330283/76132641-c9164800-5fc8-11ea-8fc6-df93847578b7.gif" width="450"><img src="https://user-images.githubusercontent.com/44330283/76132955-776ebd00-5fca-11ea-8588-b6743dd61863.gif" width="450">
+### Rotating and Scaling Objects
+To Rotate an object, Right Click somewhere on the object and start dragging. It will rotate until you let go of the Right Mouse Button. You can press [X], [Y], or [Z] to use the Axis Locks (Allowing you to rotate along a specific axis only). Dual Axis Locking is not available while rotating. All selected objects will rotate when you Left Click and drag. The pivot point is always the center of your entire selection so keep that in mind. You can hold shift if you want to use Rotation Snap to quickly align objects to a certain angle. Helpful for 90 degree rotations.<br/>![Spotlight-RotateObject](https://user-images.githubusercontent.com/44330283/76133421-f107aa80-5fcc-11ea-802a-9caed4f66d51.gif)<br/>
+To Scale an object, Middle Click somewhere on the object and start dragging (Middle Click is often pushing the scroll-wheel down). It will start scaling until you let go of the Middle Mouse Button. You can press [X], [Y], or [Z] to use the Axis Locks (Allowing you to scale on a specific axis only). Alternatively, you can hold shift and press [X], [Y], or [Z] to do a Dual Axis Lock (It excludes the button you pressed). You don't have to hold shift after the Axis Lock / Dual Axis Lock appears (Two lines in the axis you can move in). All selected objects will scale when you Left Click and drag. The scaling center is always the center of your entire selection so keep that in mind. You can hold Shift if you want to use Scale Snap to quickly align objects to a given scale.<br/>![Spotlight-ScaleObject](https://user-images.githubusercontent.com/44330283/76133826-febe2f80-5fce-11ea-8e02-fd4ede35b146.gif)<br/>
