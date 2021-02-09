@@ -22,29 +22,57 @@ If you want to do any editing, you're going to need to open the level first.<br/
 File > Open (Keyboard Shortcut: [CTRL]+[O]) will give you a file selector which you will use to choose which file from the StageData folder you want to open. Pick a file from there and Spotlight will load the level. Certain levels may take some time to load (Like the Worldmap), but don't worry, Loadin G. Bar will accompany you through your wait.
 ## Via the Level Selector
 File > Open With Selector will give you a Level Selector. It looks like this:<br/>
-![image](https://user-images.githubusercontent.com/44330283/76051332-484f4180-5f1f-11ea-9009-4b555b73790b.png)<br/>
-Basically, the way this works, is it tells you the world, and the name of the stage. For example, Super Bell Hill (W1-1) is `EnterCatMarioStage`. This list displays the levels in the in-game Numerical order...mostly. The extra stages (Example: W1-Castle) aren't in any particular order. Double click on an entry (Or single click and then click "Select") to load that level. It's worth noting that the files it loads from this menu are from your 3D World file directory (The one inside [Spotlight Settings](./spotlight-settings)).<br/>
+![image](https://user-images.githubusercontent.com/44330283/107297639-a0909c80-6a28-11eb-98ab-60db5219c02b.png)
+
+
+Basically, you pick the world that your level is in, and then from there you can pick what stage you want to open. Double click on an entry (Or single click and then click "Select") to load that level. It's worth noting that the files it loads from this menu are based on your settings. (See [Spotlight Settings](./spotlight-settings)).<br/>
 
 ***
 
 # Editor Controls and Menus
-![image](https://user-images.githubusercontent.com/44330283/76053105-f3acc600-5f20-11ea-902e-5cb17ebbe22f.png)<br/>
-This is what the editor looks like with Super Bell Hill (`EnterCatMarioStage`) loaded. The **right** is the 3D View, while the **upper left** is the Object List and the **lower left** being the Properties Area.
+![image](https://user-images.githubusercontent.com/44330283/107298070-8c996a80-6a29-11eb-9944-9d9c2ea0ee0c.png)
+
+
+This is what the editor looks like with Super Bell Hill (`EnterCatMarioStage`) loaded. The **right** is the 3D View, while the **upper left** is the Object List and the **lower left** being the Properties Area. Just underneath the 3D View is the Quick Favorites bar.
 ## 3D View
-![image](https://user-images.githubusercontent.com/44330283/76053315-a1b87000-5f21-11ea-90c4-302a89fe9f64.png)<br/>
+![image](https://user-images.githubusercontent.com/44330283/107298213-c4081700-6a29-11eb-8aa7-bfdd74d7374e.png)
+
+
 The 3D View is the main part of Spotlight, as it's where you position objects in the level. It has two modes: **Object Mode** and **Linking Mode**. We'll get to those in a bit, first lets go over the controls.
+
 ### Moving Your View
 You can move your view using the mouse. Right click & drag to rotate the camera, Left click & drag to pan the camera<br/>
-![Spotlight-MouseMovement](https://user-images.githubusercontent.com/44330283/76103473-9cd9d780-5f86-11ea-97f1-63abc4926f3b.gif)<br/>
-Zoom in and out by using the Scroll-wheel. While zooming, Spotlight will zoom towards where the mouse is, so keep that in-mind.<br/>![Spotlight-MouseMovement2](https://user-images.githubusercontent.com/44330283/76103793-27bad200-5f87-11ea-981e-602692c049e9.gif)<br/>
+![Spotlight-MouseMovement](https://user-images.githubusercontent.com/44330283/107300535-940f4280-6a2e-11eb-8b88-4fe4671b6d7d.gif)
+
+
+Zoom in and out by using the Scroll-wheel. While zooming, Spotlight will zoom towards where the mouse is, so keep that in-mind.<br/>
+![Spotlight-MouseMovement2](https://user-images.githubusercontent.com/44330283/107301113-a63db080-6a2f-11eb-8567-373a57178502.gif)
+
+
 ### ViewCube
-This is the ViewCube.<br/>![image](https://user-images.githubusercontent.com/44330283/76134010-2feb2f80-5fd0-11ea-8e23-da2e3e07bd97.png)<br/>It lets you quickly re-orientate the view-port by clicking on a cube face. (Excuse the glitchyness of the gif)<br/>![Spotlight-ViewCube](https://user-images.githubusercontent.com/44330283/76134352-688c0880-5fd2-11ea-8e69-48b2c0322063.gif)<br/>
+This is the ViewCube.<br/>![image](https://user-images.githubusercontent.com/44330283/76134010-2feb2f80-5fd0-11ea-8e23-da2e3e07bd97.png)<br/>It lets you quickly re-orientate the view-port by clicking on a cube face. (Excuse the glitchyness of the gif)
+
+
+![Spotlight-ViewCube](https://user-images.githubusercontent.com/44330283/107302020-74c5e480-6a31-11eb-97a0-c16ba50eae8a.gif)
+
+
 ### Selecting and Moving Objects
 Select an object by hovering your mouse over the object and then Left Clicking. This will highlight the object and fill out the Properties Area (The **lower left** section of the window). Click the object again to deselect it.
-<br/>![Spotlight-SelectObject](https://user-images.githubusercontent.com/44330283/76104090-9a2bb200-5f87-11ea-8eb4-9a3a5750d5b1.gif)<br/>
-Select multiple objects by holding shift and Left Clicking. You can also deselect one if multiple are selected by holding shift. Left Clicking any of the selected objects will deselect all of the selected objects at once.<br/>![Spotlight-SelectMultiple](https://user-images.githubusercontent.com/44330283/76104488-4e2d3d00-5f88-11ea-8fd3-2be225b84595.gif)<br/>
-Move selected objects by Left Click and dragging them. You can press [X], [Y], or [Z] to use the Axis Locks (Allowing you to move on a specific axis only). Alternatively, you can hold shift and press [X], [Y], or [Z] to do a Dual Axis Lock (It excludes the button you pressed). You don't have to hold shift after the Axis Lock / Dual Axis Lock appears (Two lines in the axis you can move in). All selected objects will move when you Left Click and drag.<br/>![Spotlight-MoveObject](https://user-images.githubusercontent.com/44330283/76132361-76885c00-5fc7-11ea-869b-0a9980fa673f.gif)<br/>
-While dragging an object, you can hold Shift to snap objects along a grid. This also works with the above Axis Lock and Dual Axis Lock.<br/><img src="https://user-images.githubusercontent.com/44330283/76132641-c9164800-5fc8-11ea-8fc6-df93847578b7.gif" width="450"><img src="https://user-images.githubusercontent.com/44330283/76132955-776ebd00-5fca-11ea-8588-b6743dd61863.gif" width="450">
+
+![Spotlight-SelectObject](https://user-images.githubusercontent.com/44330283/107302741-b1dea680-6a32-11eb-8eaa-2285f60f8285.gif)
+
+Select multiple objects by holding shift and Left Clicking. You can also deselect one if multiple are selected by holding shift. Left Clicking any of the selected objects will deselect all of the selected objects at once.
+
+![Spotlight-SelectMultiple](https://user-images.githubusercontent.com/44330283/107303071-392c1a00-6a33-11eb-8117-e308bdd0d0f9.gif)
+
+Move selected objects by Left Click and dragging them. You can press [X], [Y], or [Z] to use the Axis Locks (Allowing you to move on a specific axis only). Alternatively, you can hold shift and press [X], [Y], or [Z] to do a Dual Axis Lock (It excludes the button you pressed). You don't have to hold shift after the Axis Lock / Dual Axis Lock appears (Two lines in the axis you can move in). All selected objects will move when you Left Click and drag.
+
+![Spotlight-MoveObject](https://user-images.githubusercontent.com/44330283/107304028-1e5aa500-6a35-11eb-839b-b4f0f16a4a75.gif)
+
+While dragging an object, you can hold Shift to snap objects along a grid. This also works with the above Axis Lock and Dual Axis Lock.
+
+![Spotlight-SnapObject](https://user-images.githubusercontent.com/44330283/107310225-dc376080-6a40-11eb-9c1c-ce541a925d23.gif)
+
 ### Rotating and Scaling Objects
 To Rotate an object, Right Click somewhere on the object and start dragging. It will rotate until you let go of the Right Mouse Button. You can press [X], [Y], or [Z] to use the Axis Locks (Allowing you to rotate along a specific axis only). Dual Axis Locking is not available while rotating. All selected objects will rotate when you Left Click and drag. The pivot point is always the center of your entire selection so keep that in mind. You can hold shift if you want to use Rotation Snap to quickly align objects to a certain angle. Helpful for 90 degree rotations.<br/>![Spotlight-RotateObject](https://user-images.githubusercontent.com/44330283/76133421-f107aa80-5fcc-11ea-802a-9caed4f66d51.gif)<br/>
 To Scale an object, Middle Click somewhere on the object and start dragging (Middle Click is often pushing the scroll-wheel down). It will start scaling until you let go of the Middle Mouse Button. You can press [X], [Y], or [Z] to use the Axis Locks (Allowing you to scale on a specific axis only). Alternatively, you can hold shift and press [X], [Y], or [Z] to do a Dual Axis Lock (It excludes the button you pressed). You don't have to hold shift after the Axis Lock / Dual Axis Lock appears (Two lines in the axis you can move in). All selected objects will scale when you Left Click and drag. The scaling center is always the center of your entire selection so keep that in mind. You can hold Shift if you want to use Scale Snap to quickly align objects to a given scale.<br/>![Spotlight-ScaleObject](https://user-images.githubusercontent.com/44330283/76133826-febe2f80-5fce-11ea-8e02-fd4ede35b146.gif)<br/>
